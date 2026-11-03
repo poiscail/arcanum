@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "arcanum",
+	"version": "${version}",
+	"name": "Arcanum",
+	"description": "Magie destructrice : sorts sur 7 cercles, sorts interdits secrets, effets Cascade, roue des sorts (touche R) et Table arcanique pour personnaliser ta baguette.",
+	"authors": [
+		"elpoiscail"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.arcanum.Arcanum"
+		],
+		"client": [
+			"com.arcanum.client.ArcanumClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"cascade": "*"
+	}
+}

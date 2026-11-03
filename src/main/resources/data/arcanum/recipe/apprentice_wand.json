@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" DA", " SD", "S  "],
+  "key": { "D": { "item": "arcanum:arcane_dust" }, "A": { "item": "minecraft:amethyst_shard" }, "S": { "item": "minecraft:stick" } },
+  "result": { "id": "arcanum:apprentice_wand", "count": 1 }
+}

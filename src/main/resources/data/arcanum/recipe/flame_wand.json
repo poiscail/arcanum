@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["DFD", "BWB", "DFD"],
+  "key": { "D": { "item": "arcanum:arcane_dust" }, "F": { "item": "minecraft:fire_charge" }, "B": { "item": "minecraft:blaze_rod" }, "W": { "item": "arcanum:apprentice_wand" } },
+  "result": { "id": "arcanum:flame_wand", "count": 1 }
+}

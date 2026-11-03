@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["DHD", "NWN", "DND"],
+  "key": { "D": { "item": "arcanum:arcane_dust" }, "H": { "item": "minecraft:nether_star" }, "N": { "item": "minecraft:netherite_ingot" }, "W": { "item": "arcanum:storm_staff" } },
+  "result": { "id": "arcanum:archmage_staff", "count": 1 }
+}

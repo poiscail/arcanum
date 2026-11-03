@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["DLD", "EWE", "DGD"],
+  "key": { "D": { "item": "arcanum:arcane_dust" }, "L": { "item": "minecraft:lightning_rod" }, "E": { "item": "minecraft:echo_shard" }, "G": { "item": "minecraft:diamond_block" }, "W": { "item": "arcanum:flame_wand" } },
+  "result": { "id": "arcanum:storm_staff", "count": 1 }
+}
