@@ -3,7 +3,10 @@ plugins {
 }
 
 repositories {
-	maven { url "https://api.modrinth.com/maven" }
+	exclusiveContent {
+		forRepository { maven { url "https://api.modrinth.com/maven" } }
+		filter { includeGroup "maven.modrinth" }
+	}
 }
 
 dependencies {
@@ -12,6 +15,12 @@ dependencies {
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 	modImplementation "maven.modrinth:cascademc:fabric_1.0.0+1.21.1"
+	// Test-only shaders in runClient. Newer Iris builds can't be remapped by this Loom version.
+	modLocalRuntime "maven.modrinth:sodium:mc1.21.1-0.6.9-fabric"
+	modLocalRuntime "maven.modrinth:iris:1.8.7+1.21.1-fabric"
+	localRuntime "org.anarres:jcpp:1.4.14"
+	localRuntime "io.github.douira:glsl-transformer:2.0.1"
+	localRuntime "org.antlr:antlr4-runtime:4.13.1"
 }
 
 processResources {
