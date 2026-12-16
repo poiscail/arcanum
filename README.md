@@ -1,3 +1,5 @@
+<img src="logo.png" alt="" width="96">
+
 # Arcanum
 
 Mod de magie pour Minecraft 1.21.1 (Fabric, nécessite Fabric API et Cascade).

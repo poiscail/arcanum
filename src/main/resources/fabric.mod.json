@@ -1,4 +1,5 @@
 {
+  "icon": "assets/arcanum/icon.png",
 	"schemaVersion": 1,
 	"id": "arcanum",
 	"version": "${version}",
